@@ -1,0 +1,4 @@
+This is a sample document describing sales trends for Widgets.\n
+The dataset contains product names, prices, quantities, and sold dates.\n
+Key insights: Widget C has the lowest price but highest quantity sold. Widget B is premium priced with fewer units sold.\n
+Use this document alongside the CSV to answer business questions.

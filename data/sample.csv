@@ -1,0 +1,6 @@
+id,product,price,quantity,sold_date
+1,Widget A,19.99,10,2023-01-12
+2,Widget B,29.99,5,2023-02-03
+3,Widget C,9.99,50,2023-03-15
+4,Widget A,19.99,7,2023-04-02
+5,Widget B,29.99,2,2023-05-20
